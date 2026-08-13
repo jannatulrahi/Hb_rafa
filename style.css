@@ -1,0 +1,141 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9ec4,#ffd6e8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:450px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff4d88;
+    margin-bottom:15px;
+}
+
+p{
+    color:#555;
+    margin:15px 0;
+}
+
+img{
+    width:250px;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+    margin:20px 0;
+    border:5px solid pink;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:17px;
+    margin:10px;
+    transition:.3s;
+}
+
+#yes{
+    background:#ff4d88;
+    color:white;
+}
+
+#yes:hover{
+    background:#ff1f6a;
+}
+
+#no{
+    background:#ddd;
+    color:black;
+    position:relative;
+}
+
+#no:hover{
+    background:#ccc;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:red;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+/* Gift */
+
+.gift{
+    font-size:80px;
+    cursor:pointer;
+    animation:bounce 1s infinite;
+}
+#gift:hover{
+    transform:scale(1.0);
+}
+#message{
+    margin-top:20px;
+    font-size:20px;
+    color:#ff4081;
+}
+
+@keyframes bounce{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+}
+
+/* Love Letter */
+
+.letter{
+    background:#fff0f6;
+    padding:20px;
+    border-radius:15px;
+    line-height:1.8;
+}
